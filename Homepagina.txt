@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #083B66;
+      --sand: #F6E9D7;
+      --gold: #C79A2B;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--sand);
+      color: var(--blue);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background-color: var(--sand);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header img {
+      height: 70px;
+      margin: 10px 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding-bottom: 10px;
+    }
+    nav a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: var(--gold);
+    }
+    .hero {
+      position: relative;
+      background-image: url('placeholder-villa.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 75vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--white);
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(8,59,102,0.45);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+    .btn-primary {
+      background-color: var(--gold);
+      color: var(--blue);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .btn-primary:hover {
+      background-color: #b58625;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .intro h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .values {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .value {
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 20px;
+      width: 250px;
+    }
+    footer {
+      background-color: var(--sand);
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: var(--blue);
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+      .values { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Blessed Stays Curaçao logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="over-ons.html">Over ons</a>
+      <a href="diensten.html">Diensten</a>
+      <a href="werkwijze.html">Werkwijze</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="tarieven.html">Tarieven</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Betrouwbaar en discreet — uw woning is onze zorg.</h1>
+      <p>Complete woningbeheer-oplossingen op Curaçao: schoonmaak, gastenservice, onderhoud en meer.</p>
+      <a href="contact.html" class="btn-primary">Vraag een gratis intake aan</a>
+    </div>
+  </section>
+
+  <section class="intro">
+    <h2>Welkom bij Blessed Stays Curaçao</h2>
+    <p>Blessed Stays Woningbeheer Curaçao ontzorgt huiseigenaren met persoonlijke aandacht, lokale kennis en discrete service.</p>
+    <div class="values">
+      <div class="value"><h3>Betrouwbaar</h3><p>Wij behandelen uw woning alsof het onze eigen woning is.</p></div>
+      <div class="value"><h3>Discreet</h3><p>Wij respecteren de privacy van onze klanten en hun gasten.</p></div>
+      <div class="value"><h3>Zorgzaam</h3><p>Wij bieden onderhoud en service met oog voor detail.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    © Blessed Stays Curaçao
+  </footer>
+</body>
+</html>

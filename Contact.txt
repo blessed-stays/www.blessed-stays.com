@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #083B66;
+      --sand: #F6E9D7;
+      --gold: #C79A2B;
+      --white: #FFFFFF;
+    }
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--sand);
+      color: var(--blue);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background-color: var(--sand);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header img {height: 70px; margin: 10px 0;}
+    nav {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 20px; padding-bottom: 10px;
+    }
+    nav a {
+      color: var(--blue); text-decoration: none; font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      background-image: url('placeholder-contact.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 40vh;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--white);
+      position: relative;
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute; top:0; left:0; width:100%; height:100%;
+      background: rgba(8,59,102,0.45);
+    }
+    .hero h1 {
+      position: relative;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      z-index: 2;
+    }
+    main {
+      padding: 60px 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    label {
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+    input, textarea {
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+    }
+    textarea { resize: vertical; min-height: 120px; }
+    .btn-primary {
+      background-color: var(--gold);
+      color: var(--blue);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .btn-primary:hover {
+      background-color: #b58625;
+    }
+    footer {
+      background-color: var(--sand);
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: var(--blue);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Blessed Stays Curaçao logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="over-ons.html">Over ons</a>
+      <a href="diensten.html">Diensten</a>
+      <a href="werkwijze.html">Werkwijze</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="tarieven.html">Tarieven</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Contact</h1>
+  </section>
+
+  <main>
+    <h2>Neem contact met ons op</h2>
+    <p>Heeft u vragen over onze diensten of wilt u een vrijblijvende offerte aanvragen? Vul het onderstaande formulier in. Wij nemen spoedig contact met u op.</p>
+
+    <form action="https://formsubmit.co/blessed-stays@outlook.com" method="POST">
+      <input type="hidden" name="_next" value="https://blessedstays.nl/bedankt.html">
+      <input type="hidden" name="_subject" value="Nieuw bericht via Blessed Stays website">
+      <input type="hidden" name="_captcha" value="false">
+
+      <label for="name">Naam *</label>
+      <input type="text" id="name" name="Naam" required>
+
+      <label for="email">E-mailadres *</label>
+      <input type="email" id="email" name="E-mail" required>
+
+      <label for="phone">Telefoonnummer</label>
+      <input type="text" id="phone" name="Telefoon">
+
+      <label for="message">Bericht *</label>
+      <textarea id="message" name="Bericht" required></textarea>
+
+      <button type="submit" class="btn-primary">Verstuur bericht</button>
+    </form>
+  </main>
+
+  <footer>
+    © Blessed Stays Curaçao
+  </footer>
+</body>
+</html>

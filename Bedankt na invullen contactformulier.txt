@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bedankt</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #083B66;
+      --sand: #F6E9D7;
+      --gold: #C79A2B;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--sand);
+      color: var(--blue);
+      text-align: center;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: var(--sand);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header img {
+      height: 70px;
+      margin: 15px 0;
+    }
+    main {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--blue);
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    a.btn-primary {
+      background-color: var(--gold);
+      color: var(--blue);
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    a.btn-primary:hover {
+      background-color: #b58625;
+    }
+    footer {
+      background-color: var(--sand);
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: var(--blue);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Blessed Stays Curaçao logo">
+  </header>
+
+  <main>
+    <h1>Bedankt!</h1>
+    <p>Wij nemen spoedig contact met u op.</p>
+    <a href="index.html" class="btn-primary">Terug naar home</a>
+  </main>
+
+  <footer>
+    © Blessed Stays Curaçao
+  </footer>
+</body>
+</html>
